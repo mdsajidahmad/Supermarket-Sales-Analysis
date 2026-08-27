@@ -1,218 +1,174 @@
-🛒 Supermarket Sales Analysis
+# 🛒 Supermarket Sales Analysis
 
+### 📊 Exploratory Data Analysis using Python
 
+An Exploratory Data Analysis (EDA) project on supermarket sales data to understand **sales performance, customer behavior, product performance, payment preferences, and revenue trends**.
 
-📊 Exploratory Data Analysis using Python
+---
 
-A data analysis project focused on exploring and understanding supermarket sales data using Python and popular data analysis and visualization libraries.
+## 🎯 Project Objective
 
-This project analyzes sales performance, customer behavior, product categories, payment preferences, branch performance, and revenue trends to extract meaningful business insights from the dataset.
+The objective of this project is to analyze supermarket transaction data and identify meaningful patterns and business insights.
 
-🎯 Project Objective
+The analysis covers:
 
-The main objective of this project is to perform Exploratory Data Analysis (EDA) on supermarket transaction data and identify useful patterns and trends.
+* 📈 Revenue and gross income
+* 🏪 Branch performance
+* 🌆 City-wise sales
+* 🛍️ Product line performance
+* 👥 Customer behavior
+* 💳 Payment preferences
+* ⭐ Customer ratings
+* 📦 Quantity sold
+* 📅 Daily revenue trends
+* 🔗 Correlation between numerical variables
 
-The analysis focuses on:
+---
 
-📈 Overall revenue and gross income
-🏪 Branch-wise performance
-🌆 City-wise revenue
-🛍️ Product line performance
-👥 Customer behavior
-💳 Payment method preferences
-⭐ Customer ratings
-📦 Quantity sold
-📅 Daily revenue trends
-🔗 Relationships between numerical variables
-🛠️ Technologies & Libraries
-Technology	Purpose
-🐍 Python	Programming & Analysis
-🐼 Pandas	Data manipulation
-🔢 NumPy	Numerical operations
-📊 Matplotlib	Data visualization
-📉 Seaborn	Statistical visualization
-📓 Jupyter Notebook	Development environment
-📂 Dataset
+## 🛠️ Technologies Used
 
-The dataset contains supermarket transaction records with information about customers, products, revenue, costs, payments, and ratings.
+* Python
+* Pandas
+* NumPy
+* Matplotlib
+* Seaborn
+* Jupyter Notebook
 
-Dataset Columns
-invoice_id
-branch
-city
-customer_type
-gender_customer
-product_line
-unit_cost
-quantity
-5pct_markup
-revenue
-date
-time
-payment_method
-cogs
-gm_pct
-gross_income
-rating
-🔍 Data Analysis Process
-1️⃣ Data Loading
+---
 
-The dataset was loaded using Pandas.
+## 📂 Dataset
 
-import pandas as pd
-import numpy as np
-import matplotlib.pyplot as plt
-import seaborn as sns
+The dataset contains supermarket transaction information including:
 
-df = pd.read_csv("supermarket_sales.csv")
-2️⃣ Data Exploration
+* Branch and city
+* Customer type and gender
+* Product line
+* Quantity and unit cost
+* Revenue and gross income
+* Payment method
+* Date and time
+* Customer rating
 
-The dataset was explored using:
+---
 
-df.head()
-df.shape
-df.info()
-df.describe()
-df.isnull().sum()
-df.duplicated().sum()
-df.nunique()
-df.columns
-3️⃣ Data Preprocessing
+## 🔍 Analysis Performed
 
-The transaction date was converted into datetime format:
+### Data Exploration
 
-df['date'] = pd.to_datetime(df['date'])
+* Dataset structure and dimensions
+* Data types
+* Statistical summary
+* Missing values
+* Duplicate records
+* Unique values
 
-Additional date features were extracted:
+### Data Preprocessing
 
-df['month'] = df['date'].dt.month
-df['day'] = df['date'].dt.day
-df['day_name'] = df['date'].dt.day_name()
-📊 Visualizations
+* Converted transaction dates to datetime format
+* Extracted month, day, and day name
 
-The project contains multiple visualizations to understand different aspects of the supermarket data.
+### Data Visualization
 
-Revenue Analysis
-Revenue by City
-Revenue by Branch
-Revenue by Product Line
-Daily Revenue Trend
-Customer Analysis
-Customer Gender Distribution
-Customer Type vs Revenue
-Customer Rating Distribution
-Average Rating by Product Line
-Product Analysis
-Product Line Distribution
-Quantity Sold by Product Line
-Gross Income by Product Line
-Payment Analysis
-Payment Method Distribution
-Correlation Analysis
+* Revenue by city
+* Revenue by branch
+* Revenue by product line
+* Customer gender distribution
+* Customer type analysis
+* Payment method distribution
+* Daily revenue trend
+* Customer rating distribution
+* Quantity distribution
+* Gross income by product line
+* Correlation heatmap
 
-A correlation heatmap was used to understand relationships between numerical variables.
+---
 
-📈 Key Results
+## 📈 Key Results
 
-The analysis produced the following results:
+| Metric                      |                 Result |
+| --------------------------- | ---------------------: |
+| 💰 Total Revenue            |        **322,966.749** |
+| 📈 Total Gross Income       |         **15,379.369** |
+| 📦 Total Quantity Sold      |              **5,510** |
+| ⭐ Average Customer Rating   |               **6.97** |
+| 🏆 Top Product Line         | **Food and beverages** |
+| 🌆 Highest Revenue City     |          **Naypyitaw** |
+| 🏪 Highest Revenue Branch   |           **Branch C** |
+| 💳 Most Used Payment Method |            **Ewallet** |
 
-Metric	Result
-💰 Total Revenue	322,966.749
-📈 Total Gross Income	15,379.369
-📦 Total Quantity Sold	5,510
-⭐ Average Customer Rating	6.9727
-🏆 Top Product Line	Food and beverages
-🌆 Highest Revenue City	Naypyitaw
-🏪 Highest Revenue Branch	Branch C
-💳 Most Used Payment Method	Ewallet
-💡 Business Insights
+---
 
-Based on the analysis:
+## 💡 Key Insights
 
-🛍️ Product Performance
+* **Food and beverages** was the highest-revenue product line.
+* **Naypyitaw** generated the highest total revenue among the cities.
+* **Branch C** recorded the highest revenue.
+* **Ewallet** was the most frequently used payment method.
+* The overall average customer rating was approximately **6.97**.
 
-Food and beverages was the highest-revenue product line in the analyzed dataset, indicating strong demand for this category.
+---
 
-🌆 City Performance
+## 📁 Project Structure
 
-Naypyitaw generated the highest total revenue among the cities in the dataset.
-
-🏪 Branch Performance
-
-Branch C recorded the highest revenue compared with the other branches.
-
-💳 Payment Preference
-
-Ewallet was the most frequently used payment method, showing strong adoption of digital payments among customers.
-
-⭐ Customer Satisfaction
-
-The average customer rating was approximately 6.97, providing an overall view of customer satisfaction in the dataset.
-
-📌 Project Structure
+```text
 Supermarket-Sales-Analysis/
 │
 ├── supermarket_sales_analysis.ipynb
 ├── supermarket_sales.csv
 ├── supermarket_sales_cleaned.csv
 └── README.md
-🚀 How to Run the Project
-1. Clone the Repository
-git clone https://github.com/YOUR-USERNAME/Supermarket-Sales-Analysis.git
-2. Navigate to the Project Folder
-cd Supermarket-Sales-Analysis
-3. Install Required Libraries
+```
+
+---
+
+## 🚀 How to Run
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/mdsajidahmad/Supermarket-Sales-Analysis.git
+```
+
+### 2. Install dependencies
+
+```bash
 pip install pandas numpy matplotlib seaborn jupyter
-4. Launch Jupyter Notebook
+```
+
+### 3. Open the notebook
+
+```bash
 jupyter notebook
-5. Open the Notebook
+```
 
-Open:
+Then open `supermarket_sales_analysis.ipynb` and run the cells sequentially.
 
-supermarket_sales_analysis.ipynb
+---
 
-Run the notebook cells sequentially to reproduce the analysis.
+## 🔮 Future Improvements
 
-🎓 Learning Outcomes
+* Interactive dashboard using Power BI
+* Sales forecasting
+* Customer segmentation
+* Seasonal sales analysis
+* Inventory demand prediction
 
-Through this project, I practiced:
+---
 
-Data loading and exploration
-Data cleaning and preprocessing
-Handling datetime data
-GroupBy operations
-Aggregation and statistical analysis
-Data visualization
-Correlation analysis
-Extracting business insights from raw data
-Presenting analytical results
-🔮 Future Improvements
+## 🏁 Conclusion
 
-The project can be further improved by adding:
+This project demonstrates how **Exploratory Data Analysis** can be used to transform raw supermarket transaction data into meaningful business insights.
 
-📊 Interactive dashboards using Power BI
-📈 Advanced sales forecasting
-🤖 Machine Learning-based sales prediction
-👥 Customer segmentation
-📅 Monthly and seasonal sales analysis
-📦 Inventory demand prediction
-🏁 Conclusion
+The analysis provides an overview of sales performance, customer preferences, product performance, and branch-level revenue, helping demonstrate practical data analysis skills using Python.
 
-This project demonstrates how Exploratory Data Analysis can transform raw supermarket transaction data into meaningful business insights.
+---
 
-By analyzing revenue, product performance, customer behavior, payment methods, branches, and cities, the project provides a clearer understanding of supermarket sales patterns and helps identify areas that can support better business decisions.
+## 👨‍💻 Author
 
-👨‍💻 Author
-Mohammad Sajid Ahmad
+### **Mohammad Sajid Ahmad**
 
-B.Tech — Computer Science & Engineering (Artificial Intelligence)
+**B.Tech — Computer Science & Engineering (Artificial Intelligence)**
 
-Interested in:
-
-🤖 Artificial Intelligence
-📊 Data Analysis
-🐍 Python
-🧠 Machine Learning
-💻 Software Development
+Interested in **Artificial Intelligence, Data Analysis, Machine Learning, and Python**.
 
 ⭐ If you find this project useful, consider giving the repository a star!
