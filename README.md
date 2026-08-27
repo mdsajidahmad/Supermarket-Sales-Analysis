@@ -1,4 +1,7 @@
 🛒 Supermarket Sales Analysis
+
+
+
 📊 Exploratory Data Analysis using Python
 
 A data analysis project focused on exploring and understanding supermarket sales data using Python and popular data analysis and visualization libraries.
